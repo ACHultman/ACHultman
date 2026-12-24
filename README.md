@@ -2,17 +2,22 @@
 
 Software engineer in Vancouver. I build web and mobile products, applied AI tools, and audio software.
 
-At [Kopperfield](https://www.kopperfield.com/), I take product work from investigation through release, with ownership across reliability, performance, and billing. Previously, I built publishing tools and automation at Assembly Digital Media.
+At [Kopperfield](https://www.kopperfield.com/), I take product work from investigation through release, with ownership across reliability, performance, and billing. Before that I built publishing tools and automation at Assembly Digital Media.
+
+## Things you can run
+
+- **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
+- **[Blame](https://github.com/ACHultman/Blame)**: an MCP server that works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
+- **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result. My own site is its first customer.
+- **[wanderlust](https://github.com/ACHultman/wanderlust)**: a 2023 recreation of OpenAI's DevDay demo, where a chat drives a map. The API it was built on has since been retired, which is its own lesson in building on betas.
 
 ## Independent products
 
-Through **Perspective Labs Inc.**, I’m developing products across three areas:
+Through **Perspective Labs Inc.** I'm developing three products. All are in development.
 
-- **Before Offer**: property intelligence combining listing extraction, calculations, and AI-assisted document analysis into reports with supporting evidence.
+- **Tenurel**: property intelligence that combines listing extraction, calculations, and AI-assisted document analysis into reports with supporting evidence.
 - **Parallax Studio**: an AI video application with asynchronous GPU jobs, progress tracking, media storage, and usage accounting.
-- **Earbud**: a C++/JUCE audio-plugin prototype exploring calibrated level metering and listening-exposure estimates.
-
-These projects are in development. They let me work across product design, data pipelines, media processing, and native audio.
+- **Earbud**: a C++/JUCE audio plugin prototype for calibrated level metering and listening-exposure estimates.
 
 [Selected work](https://hultman.dev/work) · [Writing](https://hultman.dev/blog)
 
