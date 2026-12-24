@@ -6,7 +6,12 @@ At [Kopperfield](https://www.kopperfield.com/), I take product work from investi
 
 ## Things you can run
 
-MCP servers and tools, all runnable from GitHub with one `npx` command:
+MCP servers and tools, all runnable from GitHub with one `npx` command, or in Claude Code as plugins:
+
+```
+claude plugin marketplace add ACHultman/claude-plugins
+claude plugin install receipts@achultman
+```
 
 - **[mcp-pedant](https://github.com/ACHultman/mcp-pedant)**: a code review for your MCP server from someone who has read the spec. Connects as a client, probes carefully, and cites the spec for every finding or admits it is my opinion.
 - **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
