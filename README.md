@@ -21,24 +21,34 @@ npx -y github:ACHultman/careful-mcp-server#v0.1.0 my-server
 
 ## Review and safety
 
-- **[mcp-pedant](https://github.com/ACHultman/mcp-pedant)**: a code review for your MCP server from someone who has read the spec. It connects as a client, probes carefully, and cites the spec for every finding or admits it is my opinion.
-- **[mcp-stickler](https://github.com/ACHultman/mcp-stickler)**: a policy proxy for MCP servers. Read-only mode, allow and deny lists, argument guards and an audit log between any client and any stdio server. The threat model spends as long on what it does not stop as on what it does.
-- **[careful-mcp-server](https://github.com/ACHultman/careful-mcp-server)**: a starter for a TypeScript MCP server. One command, a project you can read in ten minutes, and a page explaining why each piece is there.
+- **[mcp-pedant](https://github.com/ACHultman/mcp-pedant)**: reviews an MCP server as a client and cites the spec for every finding, or admits the finding is my opinion. [Try it](https://achultman.github.io/mcp-pedant/).
+- **[mcp-stickler](https://github.com/ACHultman/mcp-stickler)**: a policy proxy between any client and any stdio MCP server, with a read-only mode, allow and deny lists, argument guards and an audit log.
+- **[careful-mcp-server](https://github.com/ACHultman/careful-mcp-server)**: a starter that writes a TypeScript MCP server you can read in ten minutes, with a page explaining why each piece is there.
 
-## Servers
+## Privacy and data
 
-Each runs from GitHub with one `npx` command, or as a plugin from [claude-plugins](https://github.com/ACHultman/claude-plugins).
+- **[howunique](https://github.com/ACHultman/howunique)**: a Rust tool that reads a CSV or Parquet file and says what share of its rows are one of a kind, which columns do the damage, and what it would cost to fix. [Try it](https://achultman.github.io/howunique/).
+- **[right-of-access](https://github.com/ACHultman/right-of-access)**: writes a request for your personal information under four Canadian privacy laws and counts the last day they have to answer. No lawyer has reviewed it. [Try it](https://achultman.github.io/right-of-access/).
+- **[noise-baseline](https://github.com/ACHultman/noise-baseline)**: what Vancouver's 3-1-1 data can and cannot say about noise, given that it counts complaints and nobody measured a sound. [Try it](https://achultman.github.io/noise-baseline/).
 
-- **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
-- **[Blame](https://github.com/ACHultman/Blame)**: works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
-- **[too-loud](https://github.com/ACHultman/too-loud)**: how loud is this file, and what does that level do to your ears. BS.1770 loudness measured from scratch and checked against the EBU's synthetic conformance cases, plus NIOSH and OSHA dose arithmetic.
-- **[make-the-ferry](https://github.com/ACHultman/make-the-ferry)**: BC ferry schedules, and when you have to leave the house. It cannot tell you whether the 3:00 is full. It is always full.
+## Things for Vancouver
 
-## Apps
+- **[make-the-ferry](https://github.com/ACHultman/make-the-ferry)**: BC ferry schedules and when you have to leave the house, from the published timetable, which cannot tell you whether the 3:00 is full. [Try it](https://achultman.github.io/make-the-ferry/).
+- **[permits-nearby](https://github.com/ACHultman/permits-nearby)**: building permits issued, council rezoning votes and non-market housing near a Vancouver address, all of it after the decision, because that is what the city publishes. [Try it](https://achultman.github.io/permits-nearby/).
+- **[noise-log](https://github.com/ACHultman/noise-log)**: a phone web app for keeping a timestamped record of a noise problem, kept on the phone. I have not yet run it on a real one. [Try it](https://achultman.github.io/noise-log/).
 
-- **[wanderlust](https://github.com/ACHultman/wanderlust)**: a chat that drives a map, live at [wanderlust.hultman.dev](https://wanderlust.hultman.dev). A 2023 recreation of OpenAI's DevDay demo. The API it was built on was retired in 2026, so I rebuilt it, which is its own lesson in building on betas.
-- **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result. I tried it on my own site first.
+## Audio
+
+- **[too-loud](https://github.com/ACHultman/too-loud)**: measures how loud an audio file is, with BS.1770 written from scratch and checked against the EBU's conformance cases, and does NIOSH and OSHA dose arithmetic. [Try it](https://achultman.github.io/too-loud/).
 - **[earbud](https://github.com/ACHultman/earbud)**: a C++/JUCE plugin prototype that meters headphone SPL and tracks noise dose inside a DAW.
+
+## The rest
+
+- **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI, where a forecast is logged with a probability, resolved later, and scored for calibration.
+- **[Blame](https://github.com/ACHultman/Blame)**: give it a domain, IP, email or URL and it finds the registrar, hosting network and abuse contacts over RDAP, then drafts a report an abuse desk might read. [Try it](https://achultman.github.io/Blame/).
+- **[use-by](https://github.com/ACHultman/use-by)**: one local list of things that expire, from domains and TLS certificates to a lease, as a CLI, an MCP server, a localhost dashboard and a GitHub Action.
+- **[wanderlust](https://github.com/ACHultman/wanderlust)**: a chat that drives a map, a 2023 recreation of OpenAI's DevDay demo that I rebuilt after the API under it was retired in 2026. [Try it](https://wanderlust.hultman.dev).
+- **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result.
 
 ## The site
 
