@@ -6,10 +6,20 @@ At [Kopperfield](https://www.kopperfield.com/), I take product work from investi
 
 ## Things you can run
 
+MCP servers and tools, all runnable from GitHub with one `npx` command:
+
+- **[mcp-pedant](https://github.com/ACHultman/mcp-pedant)**: a code review for your MCP server from someone who has read the spec. Connects as a client, probes carefully, and cites the spec for every finding or admits it is my opinion.
 - **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
-- **[Blame](https://github.com/ACHultman/Blame)**: an MCP server that works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
+- **[Blame](https://github.com/ACHultman/Blame)**: works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
+- **[too-loud](https://github.com/ACHultman/too-loud)**: how loud is this file, and what does that level do to your ears. BS.1770 loudness measured from scratch and checked against the EBU's synthetic conformance cases, plus NIOSH and OSHA dose arithmetic.
+- **[make-the-ferry](https://github.com/ACHultman/make-the-ferry)**: BC ferry schedules, and when you have to leave the house. It cannot tell you whether the 3:00 is full. It is always full.
+
+Also:
+
 - **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result. I tried it on my own site first.
-- **[wanderlust](https://github.com/ACHultman/wanderlust)**: a 2023 recreation of OpenAI's DevDay demo, where a chat drives a map. The API it was built on has since been retired, which is its own lesson in building on betas.
+- **[wanderlust](https://github.com/ACHultman/wanderlust)**: a 2023 recreation of OpenAI's DevDay demo, where a chat drives a map. The API it was built on was retired in 2026, so I rebuilt it, which is its own lesson in building on betas.
+- **[earbud](https://github.com/ACHultman/earbud)**: a C++/JUCE plugin prototype that meters headphone SPL and tracks noise dose inside a DAW.
+- [hultman.dev](https://hultman.dev) is itself an MCP server. Point a client at `https://hultman.dev/api/mcp` and ask it about my work. It has been told not to call me a ninja.
 
 ## Independent products
 
@@ -17,7 +27,7 @@ Through **Perspective Labs Inc.** I'm developing three products. All are in deve
 
 - **Tenurel**: property intelligence that combines listing extraction, calculations, and AI-assisted document analysis into reports with supporting evidence.
 - **Parallax Studio**: an AI video application with asynchronous GPU jobs, progress tracking, media storage, and usage accounting.
-- **Earbud**: a C++/JUCE audio plugin prototype for calibrated level metering and listening-exposure estimates.
+- **Earbud**: a C++/JUCE audio plugin prototype for calibrated level metering and listening-exposure estimates. [Source](https://github.com/ACHultman/earbud).
 
 [Selected work](https://hultman.dev/work) · [Writing](https://hultman.dev/blog)
 
