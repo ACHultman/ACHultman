@@ -8,7 +8,7 @@ At [Kopperfield](https://www.kopperfield.com/), I take product work from investi
 
 - **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
 - **[Blame](https://github.com/ACHultman/Blame)**: an MCP server that works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
-- **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result. My own site is its first customer.
+- **[pr-qa-copilot](https://github.com/ACHultman/pr-qa-copilot)**: a GitHub Action that runs browser journeys and runtime checks against a pull request's preview deployment and comments the result. I tried it on my own site first.
 - **[wanderlust](https://github.com/ACHultman/wanderlust)**: a 2023 recreation of OpenAI's DevDay demo, where a chat drives a map. The API it was built on has since been retired, which is its own lesson in building on betas.
 
 ## Independent products
