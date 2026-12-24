@@ -16,7 +16,7 @@ claude plugin install pedant@achultman
 **[careful-mcp-server](https://github.com/ACHultman/careful-mcp-server)** writes a TypeScript MCP server that passes that review. npm 12 needs `--allow-git=root` after `-y`.
 
 ```sh
-npx -y github:ACHultman/careful-mcp-server#v0.1.0 my-server
+npx -y github:ACHultman/careful-mcp-server#v0.1.1 my-server
 ```
 
 ## Review and safety
