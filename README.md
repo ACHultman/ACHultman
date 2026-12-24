@@ -14,6 +14,7 @@ claude plugin install receipts@achultman
 ```
 
 - **[mcp-pedant](https://github.com/ACHultman/mcp-pedant)**: a code review for your MCP server from someone who has read the spec. Connects as a client, probes carefully, and cites the spec for every finding or admits it is my opinion. [Try it in your browser](https://achultman.github.io/mcp-pedant/); the audit runs on your machine and no server of mine sees the URL.
+- **[mcp-stickler](https://github.com/ACHultman/mcp-stickler)**: a policy proxy for MCP servers. Read-only mode, allow and deny lists, argument guards and an audit log between any client and any stdio server. The threat model spends as long on what it does not stop as on what it does.
 - **[careful-mcp-server](https://github.com/ACHultman/careful-mcp-server)**: a starter for a TypeScript MCP server that passes that review on the first commit. One command, a project you can read in ten minutes, and a page explaining why each piece is there.
 - **[receipts-mcp](https://github.com/ACHultman/receipts-mcp)**: a prediction ledger for you and your AI. Log a forecast with a probability, resolve it later, get a calibration scorecard. I built it because I have been wrong at 90% confidence often enough to want the exact figure.
 - **[Blame](https://github.com/ACHultman/Blame)**: works out who to yell at. Give it a domain, IP, email, or URL and it finds the registrar, hosting network, and abuse contacts over RDAP, then helps draft a report an abuse desk might read. It started as a shell script in 2022.
