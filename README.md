@@ -33,14 +33,15 @@ npx -y github:ACHultman/careful-mcp-server#v0.1.1 my-server
 
 ## Things for Vancouver
 
-- **[make-the-ferry](https://github.com/ACHultman/make-the-ferry)**: BC ferry schedules and when you have to leave the house, from the published timetable, which cannot tell you whether the 3:00 is full. [Try it](https://achultman.github.io/make-the-ferry/).
+- **[make-the-ferry](https://github.com/ACHultman/make-the-ferry)**: BC ferry schedules and when you have to leave the house, from the published schedule feed, which is sometimes wrong. Check the sailing with BC Ferries. [Try it](https://achultman.github.io/make-the-ferry/).
 - **[permits-nearby](https://github.com/ACHultman/permits-nearby)**: building permits issued, council rezoning votes and non-market housing near a Vancouver address, all of it after the decision, because that is what the city publishes. [Try it](https://achultman.github.io/permits-nearby/).
 - **[noise-log](https://github.com/ACHultman/noise-log)**: a phone web app for keeping a timestamped record of a noise problem, kept on the phone. I have not yet run it on a real one. [Try it](https://achultman.github.io/noise-log/).
 
 ## Audio
 
 - **[too-loud](https://github.com/ACHultman/too-loud)**: measures how loud an audio file is, with BS.1770 written from scratch and checked against the EBU's conformance cases, and does NIOSH and OSHA dose arithmetic. [Try it](https://achultman.github.io/too-loud/).
-- **[earbud](https://github.com/ACHultman/earbud)**: a C++/JUCE plugin prototype that meters headphone SPL and tracks noise dose inside a DAW.
+- **[noise-kind](https://github.com/ACHultman/noise-kind)**: a 246 kB model that runs in the browser and labels two seconds of sound as construction, music, traffic, dog, voices, alarm, aircraft or other. It is weak on construction, mostly stops working through a simulated wall, and has never been tested on a real phone. [Try it](https://achultman.github.io/noise-kind/).
+- **[earbud](https://github.com/ACHultman/earbud)**: a C++/JUCE plugin prototype that meters headphone SPL and tracks noise dose inside a DAW. The release has a macOS installer, which is not signed or notarized.
 
 ## The rest
 
