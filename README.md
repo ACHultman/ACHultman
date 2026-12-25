@@ -30,6 +30,7 @@ npx -y github:ACHultman/careful-mcp-server#v0.1.1 my-server
 - **[howunique](https://github.com/ACHultman/howunique)**: a Rust tool that reads a CSV or Parquet file and says what share of its rows are one of a kind, which columns do the damage, and what it would cost to fix. [Try it](https://achultman.github.io/howunique/).
 - **[right-of-access](https://github.com/ACHultman/right-of-access)**: writes a request for your personal information under four Canadian privacy laws and counts the last day they have to answer. No lawyer has reviewed it. [Try it](https://achultman.github.io/right-of-access/).
 - **[noise-baseline](https://github.com/ACHultman/noise-baseline)**: what Vancouver's 3-1-1 data can and cannot say about noise, given that it counts complaints and nobody measured a sound. [Try it](https://achultman.github.io/noise-baseline/).
+- **[before-consent](https://github.com/ACHultman/before-consent)**: records what a web page sends, stores and loads before you touch the consent banner, and what changes after you reject. On real sites it mostly gets blocked: of 16 home pages I tried, 8 could be audited at all and 1 gave a verified rejection. Its consent-platform adapters are proven only on my own imitations, and its bundled tracker list is CC BY-NC-SA. [See a report](https://achultman.github.io/before-consent/).
 
 ## Things for Vancouver
 
